@@ -1,0 +1,21 @@
+T01 r=0 en=0 a=0 b=0 expected=0 observed=0
+T02 r=0 en=0 a=0 b=1 expected=0 observed=0
+T03 r=0 en=0 a=1 b=0 expected=0 observed=0
+T04 r=0 en=0 a=1 b=1 expected=0 observed=0
+T05 r=0 en=1 a=0 b=0 expected=0 observed=0
+T06 r=0 en=1 a=0 b=1 expected=0 observed=0
+T07 r=0 en=1 a=1 b=0 expected=0 observed=0
+T08 r=0 en=1 a=1 b=1 expected=1 observed=1
+T09 r=1 en=0 a=0 b=0 expected=0 observed=0
+T10 r=1 en=0 a=0 b=1 expected=0 observed=0
+T11 r=1 en=0 a=1 b=0 expected=0 observed=0
+T12 r=1 en=0 a=1 b=1 expected=0 observed=0
+T13 r=1 en=1 a=0 b=0 expected=0 observed=0
+T14 r=1 en=1 a=0 b=1 expected=0 observed=0
+T15 r=1 en=1 a=1 b=0 expected=0 observed=0
+T16 r=1 en=1 a=1 b=1 expected=0 observed=0
+S01 missing b: expected=x observed=x
+S02 non-binary b: expected=x observed=x
+S03 reset with missing b: expected=0 observed=0
+PASS: 16 supplied vectors and 3 synthetic checks
+tb.v:37: $finish called at 19000 (1ps)

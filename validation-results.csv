@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input T08 r0 en1 a1 b1,1,1,PASS,simulation.log T08
+T02,Missing b synthetic r0 en1 a1 b=x,x,x,PASS,simulation.log S01
+T03,Constraint violation synthetic b=z,x,x,PASS,simulation.log S02
+T04,Reset dominance with missing b,0,0,PASS,simulation.log S03
